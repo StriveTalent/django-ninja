@@ -1,5 +1,5 @@
-from ninja import NinjaAPI
-from ninja.security import django_auth
+from ninja_v0 import NinjaAPI
+from ninja_v0.security import django_auth
 
 api = NinjaAPI(csrf=True)
 

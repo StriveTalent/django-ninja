@@ -3,8 +3,8 @@
 Handling files are no different from other parameters.
 
 ```Python hl_lines="1 2 5"
-from ninja import NinjaAPI, File
-from ninja.files import UploadedFile
+from ninja_v0 import NinjaAPI, File
+from ninja_v0.files import UploadedFile
 
 @api.post("/upload")
 def upload(request, file: UploadedFile = File(...)):
@@ -30,8 +30,8 @@ To **upload several files** at the same time, just declare a `List` of `UploadFi
 
 ```Python hl_lines="1 6"
 from typing import List
-from ninja import NinjaAPI, File
-from ninja.files import UploadedFile
+from ninja_v0 import NinjaAPI, File
+from ninja_v0.files import UploadedFile
 
 @api.post("/upload-many")
 def upload_many(request, files: List[UploadedFile] = File(...)):
@@ -45,7 +45,7 @@ Note: HTTP protocol does not allow you to send files in application/json format 
 To send files along with some extra attributes you need to send bodies in multipart/form-data encoding. You can do it by simply marking fields with `Form`:
 
 ```Python hl_lines="14"
-from ninja import NinjaAPI, Schema, UploadedFile, Form, File
+from ninja_v0 import NinjaAPI, Schema, UploadedFile, Form, File
 from datetime import date
 
 api = NinjaAPI()
@@ -75,6 +75,6 @@ def create_user(request, details: UserDetails, file: UploadedFile = File(...)):
 ```
 
 this will expect from client side to send data as multipart/form-data with 2 fields:
-  
+
   - details: Json as string
   - file: file

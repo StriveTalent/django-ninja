@@ -68,15 +68,15 @@ Raised when request data does not validate
 Used to throw http error with status code from any place of the code
 
 #### `django.http.Http404`
- 
+
  Django's default 404 exception (can be returned f.e. with `get_object_or_404`)
 
 #### `Exception`
- 
+
 Any other unhandled exception by application.
 
-Default behavior 
- 
+Default behavior
+
   - **if `settings.DEBUG` is `True`** - returns a traceback in plain text (useful when debugging in console or swagger UI)
   - **else** - default django exception handler mechanism is used (error logging, email to ADMINS)
 
@@ -87,7 +87,7 @@ If you need to change default output for validation errors - override Validation
 
 
 ```Python hl_lines="1 4"
-from ninja.errors import ValidationError
+from ninja_v0.errors import ValidationError
 ...
 
 @api.exception_handler(ValidationError)
@@ -102,7 +102,7 @@ As an alternative to custom exceptions and writing handlers for it - you can as 
 
 
 ```Python
-from ninja.errors import HttpError
+from ninja_v0.errors import HttpError
 
 @api.get("/some/resource")
 def some_operation(request):

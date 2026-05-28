@@ -1,8 +1,8 @@
 from django.db import models
 
-from ninja import NinjaAPI
-from ninja.orm import create_schema
-from ninja.testing import TestClient
+from ninja_v0 import NinjaAPI
+from ninja_v0.orm import create_schema
+from ninja_v0.testing import TestClient
 
 
 def test_manytomany():

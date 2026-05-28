@@ -1,6 +1,6 @@
 # Routers
 
-Real world applications can almost never fit all logic into a single file. 
+Real world applications can almost never fit all logic into a single file.
 
 **Django Ninja** comes with an easy way to split your API into multiple modules using Routers.
 
@@ -45,7 +45,7 @@ To add API's to each of the Django applications, create an `api.py` module in ea
 Now let's add a few operations to `events/api.py`. The trick is that instead of using the `NinjaAPI` class, you use the **Router** class:
 
 ```python  hl_lines="1 4 6 13"
-from ninja import Router
+from ninja_v0 import Router
 from .models import Event
 
 router = Router()
@@ -66,7 +66,7 @@ def event_details(request, event_id: int):
 Then do the same for the `news` app with `news/api.py`:
 
 ```python  hl_lines="1 4"
-from ninja import Router
+from ninja_v0 import Router
 from .models import News
 
 router = Router()
@@ -101,7 +101,7 @@ In your top level project folder (next to `urls.py`), create another `api.py` fi
 It should look like this:
 
 ```Python
-from ninja import NinjaAPI
+from ninja_v0 import NinjaAPI
 
 api = NinjaAPI()
 
@@ -110,7 +110,7 @@ api = NinjaAPI()
 Now we import all the routers from the various apps, and include them into the main API instance:
 
 ```Python hl_lines="2 3 4 8 9 10"
-from ninja import NinjaAPI
+from ninja_v0 import NinjaAPI
 from events.api import router as events_router
 from news.api import router as news_router
 from blogs.api import router as blogs_router
@@ -168,7 +168,7 @@ Basically, what that means is that you have `add_router` both on the `api` insta
 ```Python hl_lines="7 8 9 32 33 34"
 from django.contrib import admin
 from django.urls import path
-from ninja import NinjaAPI, Router
+from ninja_v0 import NinjaAPI, Router
 
 api = NinjaAPI()
 

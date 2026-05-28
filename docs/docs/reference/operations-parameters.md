@@ -6,7 +6,7 @@ The following parameters interact with the how the OpenAPI schema (and docs) are
 
 ### `tags`
 
-You can group your API operations using the `tags` argument (`list[str]`). 
+You can group your API operations using the `tags` argument (`list[str]`).
 ```Python hl_lines="6"
 @api.get("/hello/")
 def hello(request, name: str):
@@ -29,7 +29,7 @@ You can use `tags` argument to apply tags to all operations declared by router:
 ```Python
 api.add_router("/events/", events_router, tags=["events"])
 
-# or using constructor: 
+# or using constructor:
 
 router = Router(tags=["events"])
 ```
@@ -110,12 +110,12 @@ If you want to override global behavior, you can inherit the NinjaAPI instance a
 It will be called for each operation that you defined, so you can set your custom naming logic like this:
 
 ```Python hl_lines="5 6 7 9"
-from ninja import NinjaAPI
+from ninja_v0 import NinjaAPI
 
 class MySuperApi(NinjaAPI):
 
     def get_openapi_operation_id(self, operation):
-        # here you can access operation ( .path , .view_func, etc) 
+        # here you can access operation ( .path , .view_func, etc)
         return ...
 
 api = MySuperApi()
@@ -175,7 +175,7 @@ You can customize your OpenAPI schema for specific endpoint (detail [OpenAPI Cus
 )
 def some_operation(request):
     pass
-    
+
 # You can add additional responses to the automatically generated schema
 @api.post(
     "/tasks",
@@ -235,7 +235,7 @@ See the [Reverse Resolution of URLs](../guides/urls.md) guide for more details.
 ## Specifying servers
 If you want to specify single or multiple servers for OpenAPI specification `servers` can be used when initializing NinjaAPI instance:
 ```Python hl_lines="4 5 6 7"
-from ninja import NinjaAPI
+from ninja_v0 import NinjaAPI
 
 api = NinjaAPI(
         servers=[

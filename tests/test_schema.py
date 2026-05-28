@@ -4,8 +4,8 @@ from unittest.mock import Mock
 from django.db.models import Manager, QuerySet
 from django.db.models.fields.files import ImageFieldFile
 
-from ninja import Schema
-from ninja.schema import Field
+from ninja_v0 import Schema
+from ninja_v0.schema import Field
 
 
 class FakeManager(Manager):

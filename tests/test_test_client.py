@@ -5,9 +5,9 @@ from unittest import mock
 import pytest
 from django.utils import timezone
 
-from ninja import Router
-from ninja.schema import Schema
-from ninja.testing import TestClient
+from ninja_v0 import Router
+from ninja_v0.schema import Schema
+from ninja_v0.testing import TestClient
 
 router = Router()
 

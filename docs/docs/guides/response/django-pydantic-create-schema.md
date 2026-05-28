@@ -24,12 +24,12 @@ Take this example:
 
 ```Python hl_lines="2 4"
 from django.contrib.auth.models import User
-from ninja.orm import create_schema
+from ninja_v0.orm import create_schema
 
 UserSchema = create_schema(User)
 
 # Will create schema like this:
-# 
+#
 # class UserSchema(Schema):
 #     id: int
 #     username: str
@@ -55,7 +55,7 @@ UserSchema = create_schema(User)
 UserSchema = create_schema(User, fields=['id', 'username'])
 
 # Will create schema like this:
-# 
+#
 # class UserSchema(Schema):
 #     id: int
 #     username: str
@@ -70,7 +70,7 @@ UserSchema = create_schema(User, exclude=[
 )
 
 # Will create schema without excluded fields:
-# 
+#
 # class UserSchema(Schema):
 #    id: int
 #    username: str

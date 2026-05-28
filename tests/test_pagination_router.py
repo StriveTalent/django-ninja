@@ -1,8 +1,8 @@
 from typing import List
 
-from ninja import NinjaAPI, Schema
-from ninja.pagination import RouterPaginated
-from ninja.testing import TestClient
+from ninja_v0 import NinjaAPI, Schema
+from ninja_v0.pagination import RouterPaginated
+from ninja_v0.testing import TestClient
 
 api = NinjaAPI(default_router=RouterPaginated())
 

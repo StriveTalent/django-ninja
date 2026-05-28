@@ -4,8 +4,8 @@ from typing import List, Optional
 
 from pydantic import BaseModel
 
-from ninja import NinjaAPI, Query
-from ninja.testing import TestClient
+from ninja_v0 import NinjaAPI, Query
+from ninja_v0.testing import TestClient
 
 
 class RoomEnum(str, Enum):

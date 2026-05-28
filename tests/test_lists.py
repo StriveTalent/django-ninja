@@ -4,8 +4,8 @@ import pytest
 from django.http import QueryDict  # noqa
 from pydantic import BaseModel, Field, conlist
 
-from ninja import Form, Query, Router, Schema
-from ninja.testing import TestClient
+from ninja_v0 import Form, Query, Router, Schema
+from ninja_v0.testing import TestClient
 
 router = Router()
 

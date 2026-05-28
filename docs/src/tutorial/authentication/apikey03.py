@@ -1,4 +1,4 @@
-from ninja.security import APIKeyCookie
+from ninja_v0.security import APIKeyCookie
 
 
 class CookieKey(APIKeyCookie):

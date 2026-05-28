@@ -28,7 +28,7 @@ django-admin startproject myproject
 Let's create a module for our API. Create an `api.py` file in the same directory location as your Django project's root `urls.py`:
 
 ```Python
-from ninja import NinjaAPI
+from ninja_v0 import NinjaAPI
 
 api = NinjaAPI()
 ```
@@ -53,7 +53,7 @@ urlpatterns = [
 operation.
 
 ```Python hl_lines="5-7"
-from ninja import NinjaAPI
+from ninja_v0 import NinjaAPI
 
 api = NinjaAPI()
 

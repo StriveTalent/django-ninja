@@ -2,9 +2,9 @@ from unittest.mock import Mock
 
 import pytest
 
-from ninja import NinjaAPI
-from ninja.errors import ConfigError
-from ninja.security import (
+from ninja_v0 import NinjaAPI
+from ninja_v0.errors import ConfigError
+from ninja_v0.security import (
     APIKeyCookie,
     APIKeyHeader,
     APIKeyQuery,
@@ -13,8 +13,8 @@ from ninja.security import (
     django_auth,
     django_auth_superuser,
 )
-from ninja.security.base import AuthBase
-from ninja.testing import TestClient
+from ninja_v0.security.base import AuthBase
+from ninja_v0.testing import TestClient
 
 
 def callable_auth(request):

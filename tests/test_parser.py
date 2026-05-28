@@ -2,9 +2,9 @@ from typing import List
 
 from django.http import HttpRequest, QueryDict
 
-from ninja import NinjaAPI
-from ninja.parser import Parser
-from ninja.testing import TestClient
+from ninja_v0 import NinjaAPI
+from ninja_v0.parser import Parser
+from ninja_v0.testing import TestClient
 
 
 class MyParser(Parser):

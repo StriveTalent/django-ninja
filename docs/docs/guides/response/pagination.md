@@ -6,7 +6,7 @@
 To apply pagination to a function - just apply `paginate` decorator:
 
 ```Python hl_lines="1 4"
-from ninja.pagination import paginate
+from ninja_v0.pagination import paginate
 
 @api.get('/users', response=List[UserSchema])
 @paginate
@@ -33,7 +33,7 @@ by default limit is set to `100` (you can change it in your settings.py using `N
 This is the default pagination class (You can change it in your settings.py using `NINJA_PAGINATION_CLASS` path to a class)
 
 ```Python hl_lines="1 4"
-from ninja.pagination import paginate, LimitOffsetPagination
+from ninja_v0.pagination import paginate, LimitOffsetPagination
 
 @api.get('/users', response=List[UserSchema])
 @paginate(LimitOffsetPagination)
@@ -54,7 +54,7 @@ this class has two input parameters:
 
 ### PageNumberPagination
 ```Python hl_lines="1 4"
-from ninja.pagination import paginate, PageNumberPagination
+from ninja_v0.pagination import paginate, PageNumberPagination
 
 @api.get('/users', response=List[UserSchema])
 @paginate(PageNumberPagination)
@@ -105,21 +105,21 @@ To create a custom pagination class you should subclass `ninja.pagination.Pagina
  - The `paginate_queryset` method is passed the initial queryset and should return an iterable object that contains only the data in the requested page. This method accepts the following arguments:
     - `queryset`: a queryset (or iterable) returned by the api function
     - `pagination` - the paginator.Input parameters (parsed and validated)
-    - `**params`: kwargs that will contain all the arguments that decorated function received 
+    - `**params`: kwargs that will contain all the arguments that decorated function received
 
 
 Example:
 
 ```Python hl_lines="7 11 16 26"
-from ninja.pagination import paginate, PaginationBase
-from ninja import Schema
+from ninja_v0.pagination import paginate, PaginationBase
+from ninja_v0 import Schema
 
 
 class CustomPagination(PaginationBase):
     # only `skip` param, defaults to 5 per page
     class Input(Schema):
         skip: int
-        
+
 
     class Output(Schema):
         items: List[Any] # `items` is a default attribute
@@ -152,7 +152,7 @@ class CustomPagination(PaginationBase):
         results: List[Any]
         total: int
         per_page: int
-    
+
     items_attribute: str = "results"
 
 ```
@@ -165,7 +165,7 @@ There is often a case when you need to add pagination to all views that returns 
 You can use a builtin router class (`RouterPaginated`) that automatically injects pagination to all operations that defined `response=List[SomeSchema]`:
 
 ```Python hl_lines="1 3 6 10"
-from ninja.pagination import RouterPaginated
+from ninja_v0.pagination import RouterPaginated
 
 router = RouterPaginated()
 

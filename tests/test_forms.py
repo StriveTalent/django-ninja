@@ -1,8 +1,8 @@
 import pytest
 
-from ninja import Form, NinjaAPI, Schema
-from ninja.errors import ConfigError
-from ninja.testing import TestClient
+from ninja_v0 import Form, NinjaAPI, Schema
+from ninja_v0.errors import ConfigError
+from ninja_v0.testing import TestClient
 
 api = NinjaAPI()
 

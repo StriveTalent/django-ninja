@@ -29,7 +29,7 @@ To create an employee lets define an INPUT schema:
 
 ```Python
 from datetime import date
-from ninja import Schema
+from ninja_v0 import Schema
 
 class EmployeeIn(Schema):
     first_name: str
@@ -56,7 +56,7 @@ def create_employee(request, payload: EmployeeIn):
 See the recipe below for handling the file upload (when using Django models):
 
 ```Python hl_lines="2"
-from ninja import UploadedFile, File
+from ninja_v0 import UploadedFile, File
 
 @api.post("/employees")
 def create_employee(request, payload: EmployeeIn, cv: UploadedFile = File(...)):
@@ -70,7 +70,7 @@ If you just need to handle a file upload:
 
 ```Python hl_lines="2"
 from django.core.files.storage import FileSystemStorage
-from ninja import UploadedFile, File
+from ninja_v0 import UploadedFile, File
 
 STORAGE = FileSystemStorage()
 
@@ -192,7 +192,7 @@ Here's a full CRUD example:
 ```Python
 from datetime import date
 from typing import List
-from ninja import NinjaAPI, Schema
+from ninja_v0 import NinjaAPI, Schema
 from django.shortcuts import get_object_or_404
 from employees.models import Employee
 

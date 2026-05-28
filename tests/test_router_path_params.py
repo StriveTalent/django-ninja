@@ -1,7 +1,7 @@
 import pytest
 
-from ninja import NinjaAPI, Path, Router
-from ninja.testing import TestClient
+from ninja_v0 import NinjaAPI, Path, Router
+from ninja_v0.testing import TestClient
 
 api = NinjaAPI()
 router_with_path_type = Router()

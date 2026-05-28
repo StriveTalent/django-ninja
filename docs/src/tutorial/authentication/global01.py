@@ -1,5 +1,5 @@
-from ninja import NinjaAPI, Form
-from ninja.security import HttpBearer
+from ninja_v0 import NinjaAPI, Form
+from ninja_v0.security import HttpBearer
 
 
 class GlobalAuth(HttpBearer):

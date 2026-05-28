@@ -8,8 +8,8 @@ The most common response type for a REST API is usually JSON.
 To create your own renderer, you need to inherit `ninja.renderers.BaseRenderer` and override the `render` method. Then you can pass an instance of your class to `NinjaAPI` as the `renderer` argument:
 
 ```Python hl_lines="5 8 9"
-from ninja import NinjaAPI
-from ninja.renderers import BaseRenderer
+from ninja_v0 import NinjaAPI
+from ninja_v0.renderers import BaseRenderer
 
 
 class MyRenderer(BaseRenderer):
@@ -23,7 +23,7 @@ api = NinjaAPI(renderer=MyRenderer())
 
 The `render` method takes the following arguments:
 
- - request -> HttpRequest object 
+ - request -> HttpRequest object
  - data -> object that needs to be serialized
  - response_status as an `int` -> the HTTP status code that will be returned to the client
 
@@ -39,8 +39,8 @@ Here's an example renderer class that uses `orjson`:
 
 ```Python hl_lines="9 10"
 import orjson
-from ninja import NinjaAPI
-from ninja.renderers import BaseRenderer
+from ninja_v0 import NinjaAPI
+from ninja_v0.renderers import BaseRenderer
 
 
 class ORJSONRenderer(BaseRenderer):
@@ -64,8 +64,8 @@ This is how you create a renderer that outputs all responses as XML:
 from io import StringIO
 from django.utils.encoding import force_str
 from django.utils.xmlutils import SimplerXMLGenerator
-from ninja import NinjaAPI
-from ninja.renderers import BaseRenderer
+from ninja_v0 import NinjaAPI
+from ninja_v0.renderers import BaseRenderer
 
 
 class XMLRenderer(BaseRenderer):

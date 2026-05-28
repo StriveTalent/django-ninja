@@ -2,10 +2,10 @@ from typing import Any, List
 
 import pytest
 
-from ninja import NinjaAPI, Schema
-from ninja.errors import ConfigError
-from ninja.pagination import PageNumberPagination, PaginationBase, paginate
-from ninja.testing import TestClient
+from ninja_v0 import NinjaAPI, Schema
+from ninja_v0.errors import ConfigError
+from ninja_v0.pagination import PageNumberPagination, PaginationBase, paginate
+from ninja_v0.testing import TestClient
 
 api = NinjaAPI()
 

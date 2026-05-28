@@ -7,7 +7,7 @@ Imagine you need to create an API operation that creates a user. The **input** p
 Let's create the input schema:
 
 ```Python hl_lines="3 5"
-from ninja import Schema
+from ninja_v0 import Schema
 
 class UserIn(Schema):
     username: str
@@ -26,7 +26,7 @@ def create_user(request, data: UserIn):
 Now let's define the output schema, and pass it as a `response` argument to the `@api.post` decorator:
 
 ```Python hl_lines="8 9 10 13 18"
-from ninja import Schema
+from ninja_v0 import Schema
 
 class UserIn(Schema):
     username: str
@@ -74,7 +74,7 @@ Now let's output all tasks, and for each task, output some fields about the user
 
 ```Python  hl_lines="13 16"
 from typing import List
-from ninja import Schema
+from ninja_v0 import Schema
 
 class UserSchema(Schema):
     id: int
@@ -99,7 +99,7 @@ If you execute this operation, you should get a response like this:
 ```JSON  hl_lines="6 7 8 9 16"
 [
     {
-        "id": 1, 
+        "id": 1,
         "title": "Task 1",
         "is_completed": false,
         "owner": {
@@ -109,7 +109,7 @@ If you execute this operation, you should get a response like this:
         }
     },
     {
-        "id": 2, 
+        "id": 2,
         "title": "Task 2",
         "is_completed": false,
         "owner": null
@@ -128,7 +128,7 @@ Using the models from above, let's make a schema that just includes the task
 owner's first name inline, and also uses `completed` rather than `is_completed`:
 
 ```Python hl_lines="1 7-9"
-from ninja import Field, Schema
+from ninja_v0 import Field, Schema
 
 
 class TaskSchema(Schema):
@@ -288,7 +288,7 @@ To avoid this duplication you can use multiple response codes for a schema:
 
 ```Python hl_lines="2 5 8 10"
 ...
-from ninja.responses import codes_4xx
+from ninja_v0.responses import codes_4xx
 
 
 @api.post('/login', response={200: Token, codes_4xx: Message})
@@ -303,11 +303,11 @@ def login(request, payload: Auth):
 **Django Ninja** comes with the following HTTP codes:
 
 ```Python
-from ninja.responses import codes_1xx
-from ninja.responses import codes_2xx
-from ninja.responses import codes_3xx
-from ninja.responses import codes_4xx
-from ninja.responses import codes_5xx
+from ninja_v0.responses import codes_1xx
+from ninja_v0.responses import codes_2xx
+from ninja_v0.responses import codes_3xx
+from ninja_v0.responses import codes_4xx
+from ninja_v0.responses import codes_5xx
 ```
 
 You can also create your own range using a `frozenset`:
@@ -363,7 +363,7 @@ the `name` parameter to `create_schema()`
 ```Python hl_lines="3"
 UserSchema = create_schema(
     User,
-    name='UserSchema',  # !!! this is important for update_forward_refs()  
+    name='UserSchema',  # !!! this is important for update_forward_refs()
     fields=['id', 'username']
     custom_fields=[
         ('manager', 'UserSchema', None),

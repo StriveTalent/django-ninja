@@ -3,7 +3,7 @@ from sys import version_info
 
 import pytest
 
-from ninja.signature.details import is_collection_type
+from ninja_v0.signature.details import is_collection_type
 
 
 @pytest.mark.parametrize(

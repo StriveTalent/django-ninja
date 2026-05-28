@@ -1,8 +1,8 @@
 import pytest
 
-from ninja import NinjaAPI, Router
-from ninja.security import APIKeyQuery
-from ninja.testing import TestClient
+from ninja_v0 import NinjaAPI, Router
+from ninja_v0.security import APIKeyQuery
+from ninja_v0.testing import TestClient
 
 
 class Auth(APIKeyQuery):

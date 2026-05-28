@@ -1,4 +1,4 @@
-from ninja import Schema
+from ninja_v0 import Schema
 
 
 class Item(Schema):

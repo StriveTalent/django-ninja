@@ -129,7 +129,7 @@ pip install elasticsearch>=7.8.0
 And now instead of the `Elasticsearch` class, use the `AsyncElasticsearch` class and `await` the results:
 
 ```Python hl_lines="2 7 11 12"
-from ninja import NinjaAPI
+from ninja_v0 import NinjaAPI
 from elasticsearch import AsyncElasticsearch
 
 
@@ -141,7 +141,7 @@ es = AsyncElasticsearch()
 @api.get("/search")
 async def search(request, q: str):
     resp = await es.search(
-        index="documents", 
+        index="documents",
         body={"query": {"query_string": {"query": q}}},
         size=20,
     )

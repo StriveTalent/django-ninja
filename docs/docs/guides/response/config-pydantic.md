@@ -1,7 +1,7 @@
 # Overriding Pydantic Config
 
 There are many customizations available for a **Django Ninja `Schema`**, via the schema's
-[Pydantic `Config` class](https://pydantic-docs.helpmanual.io/usage/model_config/). 
+[Pydantic `Config` class](https://pydantic-docs.helpmanual.io/usage/model_config/).
 
 !!! info
     Under the hood **Django Ninja** uses [Pydantic Models](https://pydantic-docs.helpmanual.io/usage/models/)
@@ -15,7 +15,7 @@ One interesting `Config` attribute is [`alias_generator`](https://pydantic-docs.
 Using Pydantic's example in **Django Ninja** can look something like:
 
 ```python hl_lines="12 13"
-from ninja import Schema
+from ninja_v0 import Schema
 
 
 def to_camel(string: str) -> str:
@@ -31,7 +31,7 @@ class CamelModelSchema(Schema):
 ```
 
 !!! note
-    When overriding the schema's `Config`, it is necessary to inherit from the base `Config` class. 
+    When overriding the schema's `Config`, it is necessary to inherit from the base `Config` class.
 
 Keep in mind that when you want modify output for field names (like cammel case) - you need to set as well  `allow_population_by_field_name` and `by_alias`
 
@@ -74,7 +74,7 @@ schema can be used to build another class with a custom config like:
 
 ```Python hl_lines="10"
 from django.contrib.auth.models import User
-from ninja.orm import create_schema
+from ninja_v0.orm import create_schema
 
 
 BaseUserSchema = create_schema(User)

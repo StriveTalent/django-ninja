@@ -3,12 +3,12 @@
 If you want to allow the user to filter your querysets by a number of different attributes, it makes sense
 to encapsulate your filters into a `FilterSchema` class. `FilterSchema` is a regular `Schema`, so it's using all the
 necessary features of Pydantic, but it also adds some bells and whistles that ease the translation of the user-facing filtering
-parameters into database queries. 
+parameters into database queries.
 
 Start off with defining a subclass of `FilterSchema`:
 
 ```python hl_lines="6 7 8"
-from ninja import FilterSchema, Field
+from ninja_v0 import FilterSchema, Field
 from typing import Optional
 
 
@@ -51,7 +51,7 @@ def list_books(request, filters: BookFilterSchema = Query(...)):
 
     # Never serve books from inactive publishers and authors
     q = Q(author__is_active=True) | Q(publisher__is_active=True)
-    
+
     # But allow filtering the rest of the books
     q &= filters.get_filter_expression()
     return Book.objects.filter(q)
@@ -75,14 +75,14 @@ The `name` field will be converted into `Q(name=...)` expression.
 When your database lookups are more complicated than that, you can explicitly specify them in the field definition using a `"q"` kwarg:
 ```python hl_lines="2"
 class BookFilterSchema(FilterSchema):
-    name: Optional[str] = Field(q='name__icontains') 
+    name: Optional[str] = Field(q='name__icontains')
 ```
 You can even specify multiple lookup keyword argument names as a list:
 ```python hl_lines="2 3 4"
 class BookFilterSchema(FilterSchema):
     search: Optional[str] = Field(q=['name__icontains',
                                      'author__name__icontains',
-                                     'publisher__name__icontains']) 
+                                     'publisher__name__icontains'])
 ```
 By default, field-level expressions are combined using `"OR"` connector, so with the above setup, a query parameter `?search=foobar` will search for books that have "foobar" in either of their name, author or publisher.
 
@@ -103,7 +103,7 @@ class BookFilterSchema(FilterSchema):
 ```
 http://localhost:8000/api/books?search=harry&popular=true
 ```
-the `FilterSchema` instance will look for popular books that have `harry` in the book's _or_ author's name. 
+the `FilterSchema` instance will look for popular books that have `harry` in the book's _or_ author's name.
 
 
 You can customize this behavior using an `expression_connector` argument in field-level and class-level definition:
@@ -112,14 +112,14 @@ class BookFilterSchema(FilterSchema):
     active: Optional[bool] = Field(q=['is_active', 'publisher__is_active'],
                                    expression_connector='AND')
     name: Optional[str] = Field(q='name__icontains')
-    
+
     class Config:
         expression_connector = 'OR'
 ```
 
 An expression connector can take the values of `"OR"`, `"AND"` and `"XOR"`, but the latter is only [supported](https://docs.djangoproject.com/en/4.1/ref/models/querysets/#xor) in Django starting with 4.1.
 
-Now, a request with these query parameters 
+Now, a request with these query parameters
 ```
 http://localhost:8000/api/books?name=harry&active=true
 ```
@@ -143,7 +143,7 @@ You can also specify this settings for all fields at the same time in the Config
 class BookFilterSchema(FilterSchema):
     name: Optional[str] = Field(q='name__icontains')
     tag: Optional[str] = Field(q='tag', ignore_none=False)
-    
+
     class Config:
         ignore_none = False
 ```
@@ -157,7 +157,7 @@ For such cases you can implement your field filtering logic as a custom method. 
 class BookFilterSchema(FilterSchema):
     tag: Optional[str]
     popular: Optional[bool]
-    
+
     def filter_popular(self, value: bool) -> Q:
         return Q(view_count__gt=1000) | Q(download_count__gt=100) if value else Q()
 ```

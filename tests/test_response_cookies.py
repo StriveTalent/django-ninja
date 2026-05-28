@@ -1,7 +1,7 @@
 from django.http import HttpResponse
 
-from ninja import NinjaAPI
-from ninja.testing import TestClient
+from ninja_v0 import NinjaAPI
+from ninja_v0.testing import TestClient
 
 api = NinjaAPI()
 

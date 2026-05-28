@@ -1,7 +1,7 @@
 import pytest
 
-from ninja import NinjaAPI, Router
-from ninja.testing import TestClient
+from ninja_v0 import NinjaAPI, Router
+from ninja_v0.testing import TestClient
 
 api = NinjaAPI()
 

@@ -1,4 +1,4 @@
-from ninja.security import APIKeyQuery, APIKeyHeader
+from ninja_v0.security import APIKeyQuery, APIKeyHeader
 
 
 class AuthCheck:

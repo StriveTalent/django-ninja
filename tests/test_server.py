@@ -1,4 +1,4 @@
-from ninja import NinjaAPI
+from ninja_v0 import NinjaAPI
 
 
 class TestServer:

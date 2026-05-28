@@ -1,4 +1,4 @@
-from ninja.security import APIKeyHeader
+from ninja_v0.security import APIKeyHeader
 
 
 class ApiKey(APIKeyHeader):

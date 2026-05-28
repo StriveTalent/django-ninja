@@ -1,7 +1,7 @@
 from unittest.mock import patch
 
-from ninja import NinjaAPI
-from ninja.testing import TestClient
+from ninja_v0 import NinjaAPI
+from ninja_v0.testing import TestClient
 
 
 def test_examples():

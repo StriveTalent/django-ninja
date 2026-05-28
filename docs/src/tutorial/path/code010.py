@@ -1,5 +1,5 @@
 import datetime
-from ninja import Schema, Path
+from ninja_v0 import Schema, Path
 
 
 class PathDate(Schema):

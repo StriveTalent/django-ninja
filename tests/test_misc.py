@@ -4,11 +4,11 @@ import uuid
 import pytest
 from pydantic import BaseModel
 
-from ninja import NinjaAPI
-from ninja.constants import NOT_SET
-from ninja.signature.details import is_pydantic_model
-from ninja.signature.utils import NinjaUUIDConverter
-from ninja.testing import TestClient
+from ninja_v0 import NinjaAPI
+from ninja_v0.constants import NOT_SET
+from ninja_v0.signature.details import is_pydantic_model
+from ninja_v0.signature.utils import NinjaUUIDConverter
+from ninja_v0.testing import TestClient
 
 
 def test_is_pydantic_model():

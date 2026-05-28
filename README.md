@@ -56,7 +56,7 @@ pip install django-ninja
 In your django project next to urls.py create new `api.py` file:
 
 ```Python
-from ninja import NinjaAPI
+from ninja_v0 import NinjaAPI
 
 api = NinjaAPI()
 
