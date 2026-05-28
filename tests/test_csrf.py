@@ -4,10 +4,10 @@ import pytest
 from django.conf import settings
 from django.views.decorators.csrf import csrf_exempt
 
-from ninja import NinjaAPI
-from ninja.errors import ConfigError
-from ninja.security import APIKeyCookie
-from ninja.testing import TestClient as BaseTestClient
+from ninja_v0 import NinjaAPI
+from ninja_v0.errors import ConfigError
+from ninja_v0.security import APIKeyCookie
+from ninja_v0.testing import TestClient as BaseTestClient
 
 
 class TestClient(BaseTestClient):

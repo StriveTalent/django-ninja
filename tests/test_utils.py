@@ -1,6 +1,6 @@
 import pytest
 
-from ninja.utils import replace_path_param_notation
+from ninja_v0.utils import replace_path_param_notation
 
 
 @pytest.mark.parametrize(

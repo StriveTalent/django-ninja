@@ -1,4 +1,4 @@
-from ninja.security import APIKeyQuery
+from ninja_v0.security import APIKeyQuery
 from someapp.models import Client
 
 

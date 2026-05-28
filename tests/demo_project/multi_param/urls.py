@@ -1,6 +1,6 @@
 from django.urls import path
 
-from ninja import NinjaAPI
+from ninja_v0 import NinjaAPI
 
 from .api import router
 

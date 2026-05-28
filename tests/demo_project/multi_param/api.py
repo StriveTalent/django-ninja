@@ -1,6 +1,6 @@
 """Test App to use with Swagger UI and in unit tests"""
 
-from ninja import (
+from ninja_v0 import (
     Body,
     Cookie,
     Field,

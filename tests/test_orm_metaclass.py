@@ -1,8 +1,8 @@
 import pytest
 from django.db import models
 
-from ninja import ModelSchema
-from ninja.errors import ConfigError
+from ninja_v0 import ModelSchema
+from ninja_v0.errors import ConfigError
 
 
 def test_simple():

@@ -4,9 +4,9 @@ from tempfile import NamedTemporaryFile
 import pytest
 from django.http import FileResponse, HttpResponse
 
-from ninja import NinjaAPI
-from ninja.main import ConfigError
-from ninja.testing import TestClient
+from ninja_v0 import NinjaAPI
+from ninja_v0.main import ConfigError
+from ninja_v0.testing import TestClient
 
 api = NinjaAPI()
 

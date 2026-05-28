@@ -4,9 +4,9 @@ import pytest
 from django.utils.encoding import force_str
 from django.utils.xmlutils import SimplerXMLGenerator
 
-from ninja import NinjaAPI
-from ninja.renderers import BaseRenderer
-from ninja.testing import TestClient
+from ninja_v0 import NinjaAPI
+from ninja_v0.renderers import BaseRenderer
+from ninja_v0.testing import TestClient
 
 
 class XMLRenderer(BaseRenderer):

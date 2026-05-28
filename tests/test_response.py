@@ -6,9 +6,9 @@ import pytest
 from django.http import HttpResponse
 from pydantic import BaseModel, ValidationError
 
-from ninja import Router
-from ninja.responses import Response
-from ninja.testing import TestClient
+from ninja_v0 import Router
+from ninja_v0.responses import Response
+from ninja_v0.testing import TestClient
 
 router = Router()
 

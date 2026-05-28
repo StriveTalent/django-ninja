@@ -3,8 +3,8 @@ import asyncio
 import django
 import pytest
 
-from ninja import NinjaAPI
-from ninja.testing import TestAsyncClient
+from ninja_v0 import NinjaAPI
+from ninja_v0.testing import TestAsyncClient
 
 
 @pytest.mark.skipif(django.VERSION < (3, 1), reason="requires django 3.1 or higher")

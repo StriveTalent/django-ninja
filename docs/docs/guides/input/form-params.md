@@ -3,10 +3,10 @@
 **Django Ninja** also allows you to parse and validate `request.POST` data
 (aka `application x-www-form-urlencoded` or `multipart/form-data`).
 
-## Form Data as params 
+## Form Data as params
 
 ```Python hl_lines="1 4"
-from ninja import NinjaAPI, Form
+from ninja_v0 import NinjaAPI, Form
 
 @api.post("/login")
 def login(request, username: str = Form(...), password: str = Form(...)):
@@ -17,7 +17,7 @@ Note the following:
 
 1) You need to import the `Form` class from `ninja`
 ```Python
-from ninja import Form
+from ninja_v0 import Form
 ```
 
 2) Use `Form` as default value for your parameter:

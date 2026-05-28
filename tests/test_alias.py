@@ -1,4 +1,4 @@
-from ninja import Field, NinjaAPI, Schema
+from ninja_v0 import Field, NinjaAPI, Schema
 
 
 class SchemaWithAlias(Schema):

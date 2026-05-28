@@ -3,10 +3,10 @@ from typing import List, Union
 import pytest
 from pydantic import ValidationError
 
-from ninja import NinjaAPI, Schema
-from ninja.errors import ConfigError
-from ninja.responses import codes_2xx, codes_3xx
-from ninja.testing import TestClient
+from ninja_v0 import NinjaAPI, Schema
+from ninja_v0.errors import ConfigError
+from ninja_v0.responses import codes_2xx, codes_3xx
+from ninja_v0.testing import TestClient
 
 api = NinjaAPI()
 

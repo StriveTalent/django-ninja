@@ -17,8 +17,8 @@ Let's create our custom YAML parser:
 ```Python hl_lines="4 8 9"
 import yaml
 from typing import List
-from ninja import NinjaAPI
-from ninja.parser import Parser
+from ninja_v0 import NinjaAPI
+from ninja_v0.parser import Parser
 
 
 class MyYamlParser(Parser):
@@ -79,8 +79,8 @@ Parser code:
 
 ```Python hl_lines="1 8 9"
 import orjson
-from ninja import NinjaAPI
-from ninja.parser import Parser
+from ninja_v0 import NinjaAPI
+from ninja_v0.parser import Parser
 
 
 class ORJSONParser(Parser):
@@ -90,4 +90,3 @@ class ORJSONParser(Parser):
 
 api = NinjaAPI(parser=ORJSONParser())
 ```
-

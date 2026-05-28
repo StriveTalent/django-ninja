@@ -1,6 +1,6 @@
 from django.contrib import admin
 from django.urls import path
-from ninja import NinjaAPI
+from ninja_v0 import NinjaAPI
 
 api = NinjaAPI()
 

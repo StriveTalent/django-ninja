@@ -1,4 +1,4 @@
-from ninja import Form, Schema
+from ninja_v0 import Form, Schema
 from pydantic.fields import ModelField
 from typing import Generic, TypeVar
 

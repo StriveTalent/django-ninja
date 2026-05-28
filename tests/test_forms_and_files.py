@@ -1,7 +1,7 @@
 from django.core.files.uploadedfile import SimpleUploadedFile
 
-from ninja import File, Form, NinjaAPI, UploadedFile
-from ninja.testing import TestClient
+from ninja_v0 import File, Form, NinjaAPI, UploadedFile
+from ninja_v0.testing import TestClient
 
 api = NinjaAPI()
 

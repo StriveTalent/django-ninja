@@ -2,8 +2,8 @@ import django
 import pytest
 from django.http import Http404
 
-from ninja import NinjaAPI, Schema
-from ninja.testing import TestAsyncClient, TestClient
+from ninja_v0 import NinjaAPI, Schema
+from ninja_v0.testing import TestAsyncClient, TestClient
 
 api = NinjaAPI()
 

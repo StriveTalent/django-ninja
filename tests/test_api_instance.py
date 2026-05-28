@@ -2,8 +2,8 @@ from unittest import mock
 
 import pytest
 
-from ninja import NinjaAPI, Router
-from ninja.errors import ConfigError
+from ninja_v0 import NinjaAPI, Router
+from ninja_v0.errors import ConfigError
 
 api = NinjaAPI()
 router = Router()

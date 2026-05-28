@@ -3,8 +3,8 @@ from unittest import mock
 
 import pytest
 
-from ninja import Router
-from ninja.testing import TestClient
+from ninja_v0 import Router
+from ninja_v0.testing import TestClient
 
 router = Router()
 client = TestClient(router)

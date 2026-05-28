@@ -7,9 +7,9 @@ from django.contrib.postgres import fields as ps_fields
 from django.db import models
 from django.db.models import Manager
 
-from ninja.errors import ConfigError
-from ninja.orm import create_schema
-from ninja.orm.shortcuts import L, S
+from ninja_v0.errors import ConfigError
+from ninja_v0.orm import create_schema
+from ninja_v0.orm.shortcuts import L, S
 
 
 def test_inheritance():
@@ -501,8 +501,8 @@ def test_custom_fields():
 def test_duplicate_schema_names():
     from django.db import models
 
-    from ninja import Schema
-    from ninja.orm import create_schema
+    from ninja_v0 import Schema
+    from ninja_v0.orm import create_schema
 
     class TestModelDuplicate(models.Model):
         field1 = models.CharField()

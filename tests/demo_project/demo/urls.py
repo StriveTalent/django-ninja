@@ -3,7 +3,7 @@ from django.urls import path
 from multi_param.api import router as multi_param
 from someapp.api import router
 
-from ninja import NinjaAPI
+from ninja_v0 import NinjaAPI
 
 api_v1 = NinjaAPI()
 api_v1.add_router("events", router)

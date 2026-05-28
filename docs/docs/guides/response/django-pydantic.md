@@ -3,7 +3,7 @@
 
 Schemas are very useful to define your validation rules and responses, but sometimes you need to reflect your database models into schemas and keep changes in sync.
 
-## ModelSchema 
+## ModelSchema
 
 `ModelSchema` is a special base class that can automatically generate schemas from your models.
 
@@ -12,7 +12,7 @@ All you need is to set `model` and `model_fields` attributes on your schema `Con
 
 ```Python hl_lines="2 5 6 7"
 from django.contrib.auth.models import User
-from ninja import ModelSchema
+from ninja_v0 import ModelSchema
 
 class UserSchema(ModelSchema):
     class Config:
@@ -20,7 +20,7 @@ class UserSchema(ModelSchema):
         model_fields = ['id', 'username', 'first_name', 'last_name']
 
 # Will create schema like this:
-# 
+#
 # class UserSchema(Schema):
 #     id: int
 #     username: str
@@ -56,7 +56,7 @@ class UserSchema(ModelSchema):
         model_exclude = ['password', 'last_login', 'user_permissions']
 
 # Will create schema like this:
-# 
+#
 # class UserSchema(Schema):
 #     id: int
 #     username: str
@@ -70,7 +70,7 @@ class UserSchema(ModelSchema):
 
 ### Overriding fields
 
-To change default annotation for some field, or to add a new field, just use annotated attributes as usual. 
+To change default annotation for some field, or to add a new field, just use annotated attributes as usual.
 
 ```Python hl_lines="1 2 3 4 8"
 class GroupSchema(ModelSchema):

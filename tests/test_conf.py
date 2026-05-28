@@ -1,4 +1,4 @@
-from ninja.conf import settings
+from ninja_v0.conf import settings
 
 
 def test_default_configuration():

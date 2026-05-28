@@ -3,7 +3,7 @@ from typing import List
 
 from pydantic import Field
 
-from ninja import Query, Schema
+from ninja_v0 import Query, Schema
 
 
 class Filters(Schema):

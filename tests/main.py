@@ -2,7 +2,7 @@ from uuid import UUID
 
 from django.urls import register_converter
 
-from ninja import Field, Path, Query, Router, Schema
+from ninja_v0 import Field, Path, Query, Router, Schema
 
 router = Router()
 

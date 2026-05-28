@@ -4,10 +4,10 @@ import django
 import pytest
 from django.conf import settings
 
-from ninja import NinjaAPI
-from ninja.errors import ConfigError
-from ninja.security import APIKeyCookie
-from ninja.testing import TestAsyncClient as BaseTestAsyncClient
+from ninja_v0 import NinjaAPI
+from ninja_v0.errors import ConfigError
+from ninja_v0.security import APIKeyCookie
+from ninja_v0.testing import TestAsyncClient as BaseTestAsyncClient
 
 
 class TestAsyncClient(BaseTestAsyncClient):

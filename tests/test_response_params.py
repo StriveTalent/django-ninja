@@ -1,7 +1,7 @@
 from typing import Optional
 
-from ninja import NinjaAPI, Schema
-from ninja.testing import TestClient
+from ninja_v0 import NinjaAPI, Schema
+from ninja_v0.testing import TestClient
 
 api = NinjaAPI()
 

@@ -7,7 +7,7 @@ To turn it on you need to use the `csrf` argument of the NinjaAPI class:
 
 
 ```Python hl_lines="3"
-from ninja import NinjaAPI
+from ninja_v0 import NinjaAPI
 
 api = NinjaAPI(csrf=True)
 ```
@@ -19,8 +19,8 @@ api = NinjaAPI(csrf=True)
 
 
 ```Python hl_lines="4"
-from ninja import NinjaAPI
-from ninja.security import django_auth
+from ninja_v0 import NinjaAPI
+from ninja_v0.security import django_auth
 
 api = NinjaAPI(auth=django_auth)
 
@@ -30,8 +30,8 @@ it will raise an error. Instead, you need to set the `csrf` argument to `True` t
 
 
 ```Python hl_lines="4"
-from ninja import NinjaAPI
-from ninja.security import django_auth
+from ninja_v0 import NinjaAPI
+from ninja_v0.security import django_auth
 
 api = NinjaAPI(auth=django_auth, csrf=True)
 

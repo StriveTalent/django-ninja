@@ -88,7 +88,7 @@ The proposal is to have alternative called "Class Based Operation" where you can
 
 
 ```Python hl_lines="7 8"
-from ninja import Router
+from ninja_v0 import Router
 
 
 router = Router()
@@ -100,7 +100,7 @@ class Tasks:
         user_projects = request.user.project_set
         self.project = get_object_or_404(user_projects, id=project_id))
         self.tasks = self.project.task_set.all()
-    
+
     @router.get('/', response=List[TaskOut])
     def task_list(self, request):
         return self.tasks

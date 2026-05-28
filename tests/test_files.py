@@ -4,8 +4,8 @@ import pytest
 from django.core.files.uploadedfile import SimpleUploadedFile
 from django.utils.datastructures import MultiValueDict
 
-from ninja import File, NinjaAPI, UploadedFile
-from ninja.testing import TestClient
+from ninja_v0 import File, NinjaAPI, UploadedFile
+from ninja_v0.testing import TestClient
 
 api = NinjaAPI()
 

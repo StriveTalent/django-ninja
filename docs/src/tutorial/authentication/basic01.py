@@ -1,4 +1,4 @@
-from ninja.security import HttpBasicAuth
+from ninja_v0.security import HttpBasicAuth
 
 
 class BasicAuth(HttpBasicAuth):
