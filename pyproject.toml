@@ -45,7 +45,7 @@ classifiers = [
 
 requires = [
     "Django >=2.2",
-    "pydantic >=1.6,<3.0.0"
+    "pydantic >=2.0,<3.0.0"
 ]
 description-file = "README.md"
 requires-python = ">=3.7"

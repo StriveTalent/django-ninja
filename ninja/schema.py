@@ -31,7 +31,7 @@ from pydantic.main import ModelMetaclass
 from pydantic.utils import GetterDict
 
 pydantic_version = list(map(int, pydantic.VERSION.split(".")[:2]))
-assert pydantic_version >= [1, 6], "Pydantic 1.6+ required"
+assert pydantic_version >= [2, 0], "Pydantic 2.0+ required"
 
 __all__ = ["BaseModel", "Field", "validator", "DjangoGetter", "Schema"]
 
