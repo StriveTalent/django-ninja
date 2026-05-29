@@ -2,7 +2,7 @@ import itertools
 from typing import Any, Dict, Iterator, List, Optional, Set, Tuple, Type, Union, cast
 
 from django.db.models import Field, ManyToManyRel, ManyToOneRel, Model
-from pydantic import create_model as create_pydantic_model
+from pydantic.v1 import create_model as create_pydantic_model
 
 from ninja_v0.errors import ConfigError
 from ninja_v0.orm.fields import get_schema_field

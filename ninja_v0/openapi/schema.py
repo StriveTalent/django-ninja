@@ -15,8 +15,8 @@ from typing import (
     cast,
 )
 
-from pydantic import BaseModel
-from pydantic.schema import model_schema
+from pydantic.v1 import BaseModel
+from pydantic.v1.schema import model_schema
 
 from ninja_v0.constants import NOT_SET
 from ninja_v0.operation import Operation
@@ -314,7 +314,7 @@ class OpenAPISchema(dict):
 
     def add_schema_definitions(self, definitions: dict) -> None:
         # TODO: check if schema["definitions"] are unique
-        # if not - workaround (maybe use pydantic.schema.schema(models)) to process list of models
+        # if not - workaround (maybe use pydantic.v1.schema.schema(models)) to process list of models
         # assert set(definitions.keys()) - set(self.schemas.keys()) == set()
         # ::TODO:: this is broken in interesting ways for by_alias,
         #     because same schema (name) can have different values

@@ -2,8 +2,8 @@ from typing import TYPE_CHECKING, Any, ClassVar, Type, cast
 
 from django.core.exceptions import ImproperlyConfigured
 from django.db.models import Q, QuerySet
-from pydantic import BaseConfig
-from pydantic.fields import ModelField
+from pydantic.v1 import BaseConfig
+from pydantic.v1.fields import ModelField
 from typing_extensions import Literal
 
 from .schema import Schema

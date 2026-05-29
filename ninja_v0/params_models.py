@@ -4,7 +4,7 @@ from typing import TYPE_CHECKING, Any, List, Optional, Tuple, Type, TypeVar
 
 from django.conf import settings
 from django.http import HttpRequest
-from pydantic import BaseModel
+from pydantic.v1 import BaseModel
 
 from ninja_v0.compatibility import get_headers
 from ninja_v0.errors import HttpError

@@ -34,7 +34,7 @@ class AuthenticationError(Exception):
 class ValidationError(Exception):
     """
     This exception raised when operation params do not validate
-    Note: this is not the same as pydantic.ValidationError
+    Note: this is not the same as pydantic.v1.ValidationError
     the errors attribute as well holds the location of the error(body, form, query, etc.)
     """
 

@@ -1,7 +1,7 @@
 from typing import Any, Callable, Dict, Iterable, Optional, Type
 
 from django.core.files.uploadedfile import UploadedFile as DjangoUploadedFile
-from pydantic.fields import ModelField
+from pydantic.v1.fields import ModelField
 
 __all__ = ["UploadedFile"]
 

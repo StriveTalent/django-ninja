@@ -3,7 +3,7 @@ import warnings
 from collections import defaultdict, namedtuple
 from typing import Any, Callable, Dict, Generator, List, Optional, Tuple
 
-import pydantic
+import pydantic.v1
 from django.http import HttpResponse
 
 from ninja_v0 import UploadedFile, params

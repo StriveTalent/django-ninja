@@ -217,7 +217,7 @@ class Operation:
             try:
                 data = model.resolve(request, self.api, path_params)
                 values.update(data)
-            except pydantic.ValidationError as e:
+            except pydantic.v1.ValidationError as e:
                 items = []
                 for i in e.errors():
                     i["loc"] = (model._param_source,) + model._flatten_map_reverse.get(

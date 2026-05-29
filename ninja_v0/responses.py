@@ -3,7 +3,7 @@ from typing import Any, FrozenSet
 
 from django.core.serializers.json import DjangoJSONEncoder
 from django.http import JsonResponse
-from pydantic import BaseModel
+from pydantic.v1 import BaseModel
 
 __all__ = [
     "NinjaJSONEncoder",
