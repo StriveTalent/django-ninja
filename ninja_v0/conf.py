@@ -20,10 +20,10 @@ class Settings(BaseModel):
     """
 
     PAGINATION_CLASS: str = Field(
-        "ninja.pagination.LimitOffsetPagination", alias="NINJA_PAGINATION_CLASS"
+        "ninja.pagination.LimitOffsetPagination", alias="NINJA_V0_PAGINATION_CLASS"
     )
-    PAGINATION_PER_PAGE: int = Field(100, alias="NINJA_PAGINATION_PER_PAGE")
-    DOCS_VIEW: str = Field("swagger", alias="NINJA_DOCS_VIEW")
+    PAGINATION_PER_PAGE: int = Field(100, alias="NINJA_V0_PAGINATION_PER_PAGE")
+    DOCS_VIEW: str = Field("swagger", alias="NINJA_V0_DOCS_VIEW")
 
     class Config:
         orm_mode = True
