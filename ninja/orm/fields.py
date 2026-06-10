@@ -15,8 +15,8 @@ from uuid import UUID
 
 from django.db.models import ManyToManyField
 from django.db.models.fields import Field
-from pydantic import IPvAnyAddress
-from pydantic.fields import FieldInfo, Undefined
+from pydantic.v1 import IPvAnyAddress
+from pydantic.v1.fields import FieldInfo, Undefined
 
 from ninja.openapi.schema import OpenAPISchema
 

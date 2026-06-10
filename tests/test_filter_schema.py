@@ -3,7 +3,7 @@ from typing import Optional
 import pytest
 from django.core.exceptions import ImproperlyConfigured
 from django.db.models import Q, QuerySet
-from pydantic import Field
+from pydantic.v1 import Field
 
 from ninja import FilterSchema
 

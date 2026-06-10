@@ -2,7 +2,7 @@
 
 __version__ = "0.22.2"
 
-from pydantic import Field
+from pydantic.v1 import Field
 
 from ninja.files import UploadedFile
 from ninja.filter_schema import FilterSchema

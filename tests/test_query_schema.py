@@ -1,7 +1,7 @@
 from datetime import datetime
 from enum import IntEnum
 
-from pydantic import Field
+from pydantic.v1 import Field
 
 from ninja import NinjaAPI, Query, Schema
 from ninja.testing import TestClient

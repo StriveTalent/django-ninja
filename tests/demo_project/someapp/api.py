@@ -2,7 +2,7 @@ from datetime import date
 from typing import List
 
 from django.shortcuts import get_object_or_404
-from pydantic import BaseModel
+from pydantic.v1 import BaseModel
 
 from ninja import Router
 

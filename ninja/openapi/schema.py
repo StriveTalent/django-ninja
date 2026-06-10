@@ -15,8 +15,8 @@ from typing import (
     cast,
 )
 
-from pydantic import BaseModel
-from pydantic.schema import model_schema
+from pydantic.v1 import BaseModel
+from pydantic.v1.schema import model_schema
 
 from ninja.constants import NOT_SET
 from ninja.operation import Operation

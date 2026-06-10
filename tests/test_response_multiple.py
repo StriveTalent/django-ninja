@@ -1,7 +1,7 @@
 from typing import List, Union
 
 import pytest
-from pydantic import ValidationError
+from pydantic.v1 import ValidationError
 
 from ninja import NinjaAPI, Schema
 from ninja.errors import ConfigError

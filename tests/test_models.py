@@ -1,5 +1,5 @@
 import pytest
-from pydantic import BaseModel
+from pydantic.v1 import BaseModel
 
 from ninja import Form, Query, Router
 from ninja.testing import TestClient

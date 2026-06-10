@@ -2,7 +2,7 @@ from typing import List
 
 import pytest
 from django.http import QueryDict  # noqa
-from pydantic import BaseModel, Field, conlist
+from pydantic.v1 import BaseModel, Field, conlist
 
 from ninja import Form, Query, Router, Schema
 from ninja.testing import TestClient

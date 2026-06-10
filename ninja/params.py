@@ -1,6 +1,6 @@
 from typing import Any, Dict, Optional
 
-from pydantic.fields import FieldInfo, ModelField
+from pydantic.v1.fields import FieldInfo, ModelField
 
 from ninja import params_models
 

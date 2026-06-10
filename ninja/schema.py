@@ -26,9 +26,9 @@ import pydantic
 from django.db.models import Manager, QuerySet
 from django.db.models.fields.files import FieldFile
 from django.template import Variable, VariableDoesNotExist
-from pydantic import BaseModel, Field, validator
-from pydantic.main import ModelMetaclass
-from pydantic.utils import GetterDict
+from pydantic.v1 import BaseModel, Field, validator
+from pydantic.v1.main import ModelMetaclass
+from pydantic.v1.utils import GetterDict
 
 pydantic_version = list(map(int, pydantic.VERSION.split(".")[:2]))
 assert pydantic_version >= [2, 0], "Pydantic 2.0+ required"

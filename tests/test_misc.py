@@ -2,7 +2,7 @@ import copy
 import uuid
 
 import pytest
-from pydantic import BaseModel
+from pydantic.v1 import BaseModel
 
 from ninja import NinjaAPI
 from ninja.constants import NOT_SET
